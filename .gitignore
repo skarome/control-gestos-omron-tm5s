@@ -1,0 +1,13 @@
+# Entorno de Python (se crea con instalar.bat o desde VS Code)
+.venv/
+__pycache__/
+*.pyc
+
+# Modelos de MediaPipe (se descargan solos al ejecutar main.py)
+modelos/
+
+# Registro de la instalación
+instalar_log.txt
+
+# Configuración local del editor
+.vscode/
